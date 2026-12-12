@@ -403,3 +403,18 @@ apps:
     ios_url: "https://apps.apple.com/us/app/whimbrel/id6806163925"
     android_url: "https://play.google.com/store/apps/details?id=com.rowhomelabs.whimbrel"
     image: "whimbrel.webp"
+
+  - name: "Skribl"
+    app_category: "Productivity"
+    description: "Capture ideas instantly with fingertip drawing. Sketch shapes, write text, and organize personal notes."
+    web_url: "https://coderscoffeehouse.com/skribl"
+    ios_url: "https://apps.apple.com/us/app/skribl/id6757318403"
+    android_url: "https://play.google.com/store/apps/details?id=com.matthewblott.skribl"
+    image: "skribl.webp"
+
+  - name: "Jimlog"
+    app_category: "Health & Fitness"
+    description: "A simple workout tracker for recording gym sessions. Track cardio time and distance, or record weights and reps for strength training."
+    web_url: "https://coderscoffeehouse.com/jimlog"
+    ios_url: "https://apps.apple.com/us/app/jimlog/id6796638926"
+    image: "jimlog.webp"
