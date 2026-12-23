@@ -410,6 +410,7 @@ apps:
     web_url: "https://coderscoffeehouse.com/skribl"
     ios_url: "https://apps.apple.com/us/app/skribl/id6757318403"
     android_url: "https://play.google.com/store/apps/details?id=com.matthewblott.skribl"
+    source_url: "https://github.com/matthewblott/skribl"
     image: "skribl.webp"
 
   - name: "Jimlog"
@@ -417,4 +418,6 @@ apps:
     description: "A simple workout tracker for recording gym sessions. Track cardio time and distance, or record weights and reps for strength training."
     web_url: "https://coderscoffeehouse.com/jimlog"
     ios_url: "https://apps.apple.com/us/app/jimlog/id6796638926"
+    android_url: "https://play.google.com/store/apps/details?id=com.matthewblott.jimlog"
+    source_url: "https://github.com/matthewblott/jimlog"
     image: "jimlog.webp"
