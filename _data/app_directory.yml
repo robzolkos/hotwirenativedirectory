@@ -421,3 +421,11 @@ apps:
     android_url: "https://play.google.com/store/apps/details?id=com.matthewblott.jimlog"
     source_url: "https://github.com/matthewblott/jimlog"
     image: "jimlog.webp"
+
+  - name: "Music League"
+    app_category: "Music"
+    description: "Share songs that fit a theme, vote for your favorites, and compete with friends to see who has the best taste in music."
+    web_url: "https://musicleague.com"
+    ios_url: "https://apps.apple.com/us/app/music-league/id1589815321"
+    android_url: "https://play.google.com/store/apps/details?id=com.musicleague.app"
+    image: "musicleague.webp"
